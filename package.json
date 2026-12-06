@@ -1,0 +1,16 @@
+{
+  "name": "universal-social",
+  "version": "0.1.0",
+  "description": "A site-less, local-first social network ranked by the open-source X algorithm, driven through MCP (Grok Bot) and published only to X through an approval queue.",
+  "license": "MIT",
+  "author": "Joshua Almeida",
+  "type": "module",
+  "bin": { "universal-social": "src/cli.mjs", "universal-social-mcp": "src/mcp-server.mjs" },
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/mcp-server.mjs",
+    "cli": "node --disable-warning=ExperimentalWarning src/cli.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.mjs\"",
+    "sync-algorithm": "node scripts/sync-algorithm.mjs"
+  }
+}
