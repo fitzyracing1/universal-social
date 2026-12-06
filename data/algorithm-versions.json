@@ -1,0 +1,769 @@
+{
+ "generated_at": "2026-12-06T10:50:31.045Z",
+ "source": "https://github.com/xai-org/x-algorithm",
+ "source_license": "Apache-2.0",
+ "files": [
+  "home-mixer/params/param.rs",
+  "vm-ranker/params.rs"
+ ],
+ "head": "e19d150d054046b0df526ebd21ac50d818167626",
+ "versions": [
+  {
+   "sha": "134239ebb5283c0bc824e76800ceb1e2a0a092ec",
+   "short": "134239e",
+   "date": "2026-12-02T08:59:59Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/134239ebb5283c0bc824e76800ceb1e2a0a092ec",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_not_interested_weight",
+     "old": -53.07,
+     "new": -55.72
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.708,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0,
+    "rust_home_mixer_click_weight": 0.274,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2.118,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_post_video_weight": 0,
+    "rust_home_mixer_grok_analyze_weight": 0,
+    "rust_home_mixer_not_interested_weight": -55.72,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.0075,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.385,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "9081b332f25634db1c3249ebd3d56fba332fd2e6",
+   "short": "9081b33",
+   "date": "2026-11-18T02:41:04Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/9081b332f25634db1c3249ebd3d56fba332fd2e6",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_share_via_copy_link_weight",
+     "old": 0,
+     "new": 20
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.708,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0,
+    "rust_home_mixer_click_weight": 0.274,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2.118,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_post_video_weight": 0,
+    "rust_home_mixer_grok_analyze_weight": 0,
+    "rust_home_mixer_not_interested_weight": -53.07,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.0075,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.385,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "590f3926e5bc33c50d9ece13953623e1e75ee595",
+   "short": "590f392",
+   "date": "2026-11-13T21:42:04Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/590f3926e5bc33c50d9ece13953623e1e75ee595",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_share_via_copy_link_weight",
+     "old": 20,
+     "new": 0
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.708,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0,
+    "rust_home_mixer_click_weight": 0.274,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2.118,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 0,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_post_video_weight": 0,
+    "rust_home_mixer_grok_analyze_weight": 0,
+    "rust_home_mixer_not_interested_weight": -53.07,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.0075,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.385,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "021afa44cb5c5b10afa773cb52c0f5087603d478",
+   "short": "021afa4",
+   "date": "2026-11-05T05:16:01Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/021afa44cb5c5b10afa773cb52c0f5087603d478",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_favorite_weight",
+     "old": 0.66,
+     "new": 0.708
+    },
+    {
+     "key": "rust_home_mixer_video_open_weight",
+     "old": 0.02,
+     "new": 0
+    },
+    {
+     "key": "rust_home_mixer_click_weight",
+     "old": 0.3,
+     "new": 0.274
+    },
+    {
+     "key": "rust_home_mixer_share_weight",
+     "old": 2,
+     "new": 2.118
+    },
+    {
+     "key": "rust_home_mixer_not_interested_weight",
+     "old": -52.272,
+     "new": -53.07
+    },
+    {
+     "key": "rust_home_mixer_cont_dwell_time_weight",
+     "old": 0.006,
+     "new": 0.0075
+    },
+    {
+     "key": "rust_home_mixer_cont_click_dwell_time_weight",
+     "old": 0.4,
+     "new": 0.385
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.708,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0,
+    "rust_home_mixer_click_weight": 0.274,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2.118,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_post_video_weight": 0,
+    "rust_home_mixer_grok_analyze_weight": 0,
+    "rust_home_mixer_not_interested_weight": -53.07,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.0075,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.385,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "b5089266c0fbad66f388051f8f89056e2a8f974d",
+   "short": "b508926",
+   "date": "2026-11-04T17:01:39Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/b5089266c0fbad66f388051f8f89056e2a8f974d",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_grok_analyze_weight",
+     "old": null,
+     "new": 0
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.66,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.02,
+    "rust_home_mixer_click_weight": 0.3,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_post_video_weight": 0,
+    "rust_home_mixer_grok_analyze_weight": 0,
+    "rust_home_mixer_not_interested_weight": -52.272,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.006,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.4,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "7fef3ba19d82d1f76dec65f31b981ca817a2ea06",
+   "short": "7fef3ba",
+   "date": "2026-10-30T01:27:43Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/7fef3ba19d82d1f76dec65f31b981ca817a2ea06",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_post_video_weight",
+     "old": null,
+     "new": 0
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.66,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.02,
+    "rust_home_mixer_click_weight": 0.3,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_post_video_weight": 0,
+    "rust_home_mixer_not_interested_weight": -52.272,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.006,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.4,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "17c96bf346df3d62b90f1bb01830d432dba74485",
+   "short": "17c96bf",
+   "date": "2026-10-14T03:41:50Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/17c96bf346df3d62b90f1bb01830d432dba74485",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_favorite_weight",
+     "old": 0.6,
+     "new": 0.66
+    },
+    {
+     "key": "rust_home_mixer_not_interested_weight",
+     "old": -47.52,
+     "new": -52.272
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.66,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.02,
+    "rust_home_mixer_click_weight": 0.3,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_not_interested_weight": -52.272,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.006,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.4,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "e1a0375a903899984545c663bb0bccb3cdcdf046",
+   "short": "e1a0375",
+   "date": "2026-10-13T08:05:54Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/e1a0375a903899984545c663bb0bccb3cdcdf046",
+   "note": null,
+   "changes": [
+    {
+     "key": "rust_home_mixer_favorite_weight",
+     "old": 0.5,
+     "new": 0.6
+    },
+    {
+     "key": "rust_home_mixer_video_open_weight",
+     "old": 0.07,
+     "new": 0.02
+    },
+    {
+     "key": "rust_home_mixer_cont_dwell_time_weight",
+     "old": 0.004,
+     "new": 0.006
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.6,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.02,
+    "rust_home_mixer_click_weight": 0.3,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_not_interested_weight": -47.52,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.006,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.4,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "78460ca8b65c57ddd3a05f9217c8aaeba214b628",
+   "short": "78460ca",
+   "date": "2026-10-07T03:05:56Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/78460ca8b65c57ddd3a05f9217c8aaeba214b628",
+   "note": {
+    "title": "Popular-posts source turned on; post-unexplored weight 0.02 → 0.015",
+    "bullets": [
+     "Ranking weight defaults changed: `PostUnexploredWeight`: `0.02` → `0.015`.",
+     "Feature switches flipped: `EnablePopularPostsSource` (enable popular posts source) is now ON by default.",
+     "Most activity in `phoenix/` (+719/−595), `visibility-filtering/` (+37/−32), `visibility-filtering-client/` (+8/−44), `(repo root)` (+8/−7) and `home-mixer/` (+3/−3)."
+    ]
+   },
+   "changes": [
+    {
+     "key": "rust_home_mixer_post_unexplored_weight",
+     "old": 0.02,
+     "new": 0.015
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.5,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.07,
+    "rust_home_mixer_click_weight": 0.3,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.015,
+    "rust_home_mixer_not_interested_weight": -47.52,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.004,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.4,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "a707cc27ba36d3fa79450c9cffcc48a82d080b02",
+   "short": "a707cc2",
+   "date": "2026-09-29T03:06:30Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/a707cc27ba36d3fa79450c9cffcc48a82d080b02",
+   "note": {
+    "title": "Ranking weights: click 0.4 → 0.3, click-dwell 0 → 0.4, not-interested −43.2 → −47.52",
+    "bullets": [
+     "Ranking weight defaults changed: `ClickWeight`: `0.4` → `0.3` (in `home-mixer/params/param.rs` and `vm-ranker/params.rs`), `ContClickDwellTimeWeight`: `0.0` → `0.4` (in `home-mixer/params/param.rs` and `vm-ranker/params.rs`) and `NotInterestedWeight`: `-43.2` → `-47.52` (in `home-mixer/params/param.rs` and `vm-ranker/params.rs`).",
+     "Added 1 feature flag: `PhoenixRetrievalExcludeSeenPosts` (default off).",
+     "Removed 1 feature flag: `UseEngagementCounterViewCountForImpressionBoost`.",
+     "Other literal values changed in code: `cold_start_candidate(1, minutes(10), 1000),` 3→1000 (author_cold_start.rs)."
+    ]
+   },
+   "changes": [
+    {
+     "key": "rust_home_mixer_click_weight",
+     "old": 0.4,
+     "new": 0.3
+    },
+    {
+     "key": "rust_home_mixer_not_interested_weight",
+     "old": -43.2,
+     "new": -47.52
+    },
+    {
+     "key": "rust_home_mixer_cont_click_dwell_time_weight",
+     "old": 0,
+     "new": 0.4
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.5,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.07,
+    "rust_home_mixer_click_weight": 0.3,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.02,
+    "rust_home_mixer_not_interested_weight": -47.52,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.004,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0.4,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "1b3fec20bc3fd9879bc3e9f3d9c42753cdc3fede",
+   "short": "1b3fec2",
+   "date": "2026-09-23T02:19:21Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/1b3fec20bc3fd9879bc3e9f3d9c42753cdc3fede",
+   "note": {
+    "title": "vm-ranker can now compute the value model itself (off by default)",
+    "bullets": [
+     "Parameter defaults changed: `PhoenixMOEMaxResults`: `200` → `0`, `PhoenixMoeColdStartMaxResults`: `0` → `200` and `PhoenixRetrievalMOEInferenceClusterId`: `\"Experiment3Memy04\"` → `\"Experiment2Memy04\"`.",
+     "New parameter file `vm-ranker/params.rs` defines 44 params, including 27 ranking weights (see the full analysis for every default).",
+     "Added 2 feature flags: `CachedPostsReuseWeightedScore` (default off) and `VMRankerSendDebiasInputs` (default off).",
+     "New candidate hydrator: `conversation_control_hydrator`."
+    ]
+   },
+   "changes": [
+    {
+     "key": "rust_home_mixer_vm_ranker_dpp_enabled",
+     "old": null,
+     "new": true
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.5,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.07,
+    "rust_home_mixer_click_weight": 0.4,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.02,
+    "rust_home_mixer_not_interested_weight": -43.2,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.004,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_enabled": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "0d3cdd806c405f04db7030f720b48687aa304061",
+   "short": "0d3cdd8",
+   "date": "2026-08-25T23:20:04Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/0d3cdd806c405f04db7030f720b48687aa304061",
+   "note": {
+    "title": "Ranking weights: dwell 0 → 0.05, video open 0.05 → 0.07, VQV 0.05 → 0",
+    "bullets": [
+     "Ranking weight defaults changed: `DwellWeight`: `0.0` → `0.05`, `VideoOpenWeight`: `0.05` → `0.07` and `VqvWeight`: `0.05` → `0.0`.",
+     "Feature switches flipped: `EnableAdsBrandSafetyVerdictV2` (enable ads brand safety verdict v2) is now ON by default.",
+     "Parameter defaults changed: `ColdStartTsTopK`: `5` → `2`, `PhoenixAggregationType`: `\"DENSE_WITH_SHORT_DWELL\"` → `\"DENSE_WITH_LONG_DWELL\"` and `ShadowTrafficPhoenixClusterRates`: `vec![\"Experiment6Fou:1.5\".to_string()]` → `vec![]`.",
+     "Added 1 feature flag: `MultiplierPreOffset` (default off)."
+    ]
+   },
+   "changes": [
+    {
+     "key": "rust_home_mixer_video_open_weight",
+     "old": 0.05,
+     "new": 0.07
+    },
+    {
+     "key": "rust_home_mixer_vqv_weight",
+     "old": 0.05,
+     "new": 0
+    },
+    {
+     "key": "rust_home_mixer_dwell_weight",
+     "old": 0,
+     "new": 0.05
+    }
+   ],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.5,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.07,
+    "rust_home_mixer_click_weight": 0.4,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0.05,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.02,
+    "rust_home_mixer_not_interested_weight": -43.2,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.004,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  },
+  {
+   "sha": "47c1bcdadfe4911568fd6db4f8838b194325beab",
+   "short": "47c1bcd",
+   "date": "2026-08-13T17:09:58Z",
+   "url": "https://github.com/xai-org/x-algorithm/commit/47c1bcdadfe4911568fd6db4f8838b194325beab",
+   "note": {
+    "title": "Aug 13 release: ranking parameters, visibility filtering, labelers, Phoenix training code",
+    "bullets": [
+     "New parameter file `home-mixer/params/param.rs` defines 183 params, including 30 ranking weights (see the full analysis for every default).",
+     "Added 2 config parameters: `TestBoost` = `1.0` and `TestCap` = `10.0`.",
+     "New ads blenders: `following_ad_blender` and `time_gap_blender`.",
+     "New botmaker rules: `AgathaSpamProduction__ApplySearchTopTweetLabel`, `BBQDuplicateTextProd`, `BBQDuplicateTextRepliesProd`, `FollowFromActorWithPinnedLowQualityOrBadUrl`, `GroxTweetProcessor`, `LQ_Tweets_With_LQ_URL_Verdict_At_Mention_To_NonFollower`, `LQ_Tweets_With_LQ_URL_Verdict_At_Mention_To_NonFollower_v2`, `NSFW_Card_Image_Media_To_URL_Verdict` and 12 more."
+    ]
+   },
+   "changes": [],
+   "values": {
+    "rust_home_mixer_favorite_weight": 0.5,
+    "rust_home_mixer_reply_weight": 5,
+    "rust_home_mixer_retweet_weight": 1,
+    "rust_home_mixer_photo_expand_weight": 0.05,
+    "rust_home_mixer_video_open_weight": 0.05,
+    "rust_home_mixer_click_weight": 0.4,
+    "rust_home_mixer_open_link_weight": 0.2,
+    "rust_home_mixer_profile_click_weight": 0,
+    "rust_home_mixer_vqv_weight": 0.05,
+    "rust_home_mixer_share_weight": 2,
+    "rust_home_mixer_share_via_dm_weight": 5,
+    "rust_home_mixer_share_via_copy_link_weight": 20,
+    "rust_home_mixer_dwell_weight": 0,
+    "rust_home_mixer_quote_weight": 5,
+    "rust_home_mixer_quoted_click_weight": 0.05,
+    "rust_home_mixer_quoted_vqv_weight": 0,
+    "rust_home_mixer_follow_author_weight": 4,
+    "rust_home_mixer_post_unexplored_weight": 0.02,
+    "rust_home_mixer_not_interested_weight": -43.2,
+    "rust_home_mixer_block_author_weight": -31.2,
+    "rust_home_mixer_mute_author_weight": -58.8,
+    "rust_home_mixer_report_weight": -234,
+    "rust_home_mixer_not_dwelled_weight": -0.02,
+    "rust_home_mixer_cont_dwell_time_weight": 0.004,
+    "rust_home_mixer_cont_click_dwell_time_weight": 0,
+    "rust_home_mixer_bidirectional_follow_reply_weight_boost": 15,
+    "rust_home_mixer_bidirectional_follow_dwell_weight_boost": 0,
+    "rust_home_mixer_enable_author_diversity": true,
+    "rust_home_mixer_author_diversity_decay": 0.5,
+    "rust_home_mixer_author_diversity_floor": 0.25,
+    "rust_home_mixer_oon_weight_factor": 0.75,
+    "rust_home_mixer_enable_oon_rescore_for_in_network_replies_retweets": true,
+    "rust_home_mixer_vm_ranker_dpp_theta": 0.65
+   }
+  }
+ ]
+}

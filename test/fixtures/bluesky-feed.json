@@ -1,0 +1,42 @@
+{
+ "feed": [
+  {
+   "post": {
+    "uri": "at://did:plc:example123/app.bsky.feed.post/3abc",
+    "cid": "bafyexample",
+    "author": {
+     "did": "did:plc:example123",
+     "handle": "example.bsky.social",
+     "displayName": "Example Person"
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "createdAt": "2026-12-05T12:00:00.000Z",
+     "text": "Hello from a fixture post https://example.com"
+    },
+    "embed": {
+     "$type": "app.bsky.embed.external#view"
+    },
+    "likeCount": 12,
+    "replyCount": 3,
+    "repostCount": 4,
+    "quoteCount": 1,
+    "indexedAt": "2026-12-05T12:00:01.000Z"
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:example123/app.bsky.feed.post/3nort",
+    "author": {
+     "did": "did:plc:example123",
+     "handle": "example.bsky.social"
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "createdAt": "2026-12-05T13:00:00.000Z",
+     "text": ""
+    }
+   }
+  }
+ ]
+}

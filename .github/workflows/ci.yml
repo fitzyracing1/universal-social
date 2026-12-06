@@ -1,0 +1,35 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: ['22', '24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node --version
+      - name: Tests (ranking, adapters, publisher, queue, MCP, no-listener)
+        run: npm test
+      - name: CLI smoke test (dry-run only, no network)
+        env:
+          US_DB_PATH: ${{ runner.temp }}/ci.db
+        run: |
+          npm run --silent cli -- seed_demo
+          npm run --silent cli -- rank_feed --limit 3
+          npm run --silent cli -- algo_changelog --limit 2
+          npm run --silent cli -- queue_changelog
+          npm run --silent cli -- approve_post --id 1 --approved_by ci | grep '"dryRun": true'
+          npm run --silent cli -- action_log --limit 3 | grep '"ok": true'
+      - name: No secrets or committed databases
+        run: |
+          ! git ls-files | grep -E '\.(db|sqlite)$|(^|/)\.env'
+          ! git grep -nE '(AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY)' -- . ':!test/publisher.test.mjs'
